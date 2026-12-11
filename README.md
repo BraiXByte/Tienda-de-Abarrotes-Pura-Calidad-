@@ -60,5 +60,5 @@ El servidor iniciará por defecto en `http://localhost:3000`.
 | `GET` | `/api/v1/orders/user/:clientId` | Read | Consulta el historial y estatus de pedidos de un cliente |
 
 ## Enlaces del Proyecto
-* **Ambiente Productivo (Render):** `[PENDIENTE - Pegar URL de Render aquí]`
-* **Tablero de Gestión (Trello):** `[PENDIENTE - Pegar URL pública de Trello aquí]`
+* **Ambiente Productivo (Render):** (https://tienda-de-abarrotes-pura-calidad.onrender.com/)`
+* **Tablero de Gestión (Trello):** `(https://trello.com/invite/b/6b1b838932b7a7835d700eef/ATTIa4b63b48f136fba62e5e53a0045d9767C4B5B62C/proyecto-integrador-etapa-3)`
